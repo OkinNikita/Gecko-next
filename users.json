@@ -1,0 +1,8 @@
+[
+  {
+    "username": "admin",
+    "password": "admin",
+    "display_name": "Администратор",
+    "role": "admin"
+  }
+]

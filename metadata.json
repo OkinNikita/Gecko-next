@@ -1,0 +1,6 @@
+{
+  "name": "Gecko Next",
+  "description": "Платформа разметки, верификации и контроля качества речевых данных аудио и видео.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
